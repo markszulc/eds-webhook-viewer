@@ -1,0 +1,12 @@
+{
+  "name": "eds-webhook-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hello world: catch AEM Edge Delivery webhooks in App Builder and show them live in a browser tab",
+  "dependencies": {
+    "@adobe/aio-lib-state": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
